@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- 1. Анимированная жидкая волна + плавное появление текста -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=170&section=header&text=dmitrii-krasnikov&fontSize=40&fontColor=C9D1D9&animation=fadeIn&fontAlignY=38&desc=Algorithms%20%E2%80%A2%20C%2B%2B%20%E2%80%A2%20Linux&descAlignY=58&descSize=15" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=170&section=header&text=krasochkaa&fontSize=40&fontColor=C9D1D9&animation=fadeIn&fontAlignY=38&desc=Algorithms%20%E2%80%A2%20C%2B%2B%20%E2%80%A2%20Linux&descAlignY=58&descSize=15" width="100%" />
 
   <!-- 2. Динамически печатающаяся строка в стиле терминала -->
   <a href="https://github.com/dmitrii-krasnikov">
