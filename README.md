@@ -28,7 +28,9 @@
   </p>
 
   <!-- 5. График активности коммитов -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dmitrii-krasnikov&bg_color=0D1117&color=58A6FF&line=58A6FF&point=C9D1D9&area=true&hide_border=true&custom_title=Contribution%20Pulse" width="95%" alt="Activity Graph" />
+  <p>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=dmitrii-krasnikov&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
+</p>
 
   <br><br>
 
